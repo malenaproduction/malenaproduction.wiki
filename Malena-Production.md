@@ -28,7 +28,7 @@ Malena Production will help your business prosper through commercial photography
 [Professional Videographer in Singapore – Malena Production](https://malenaproduction.com/videography/)
 Malena Productions has excellent videographers who are experts in capturing the important moments of your wedding event and creating personalised cinematic-style wedding videography. Visit their website to know more!
 
-[https://malenaproduction.com/videography/event-videography-singapore/](Event Videography in Singapore by Malena Production)
+[Event Videography in Singapore by Malena Production](https://malenaproduction.com/videography/event-videography-singapore/)
 Malena Production’s approach has made them stand out amongst the others and has helped them build the trust of various corporate organizations who trust them with event coverage in Singapore. If you want to avail their service, contact them now!
 
 [Commercial Videography in Singapore by Malena Production](https://malenaproduction.com/videography/commercial-videography-singapore/)
